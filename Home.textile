@@ -1,0 +1,10 @@
+Bienvenido al Repositorio de JSL
+
+Proyecto final para la una materia de la Universidad.
+
+
+Participantes del grupo
+
+* GODOY, Jorge
+* CONTI, Sergio
+* AVILA, Lautaro
