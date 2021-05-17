@@ -1,9 +1,9 @@
 
 Reunión de planificación día: 19/04/2021, 21 hs
 
-Inicio del sprint: 19/04/2021
+Inicio del Sprint: 19/04/2021
 
-Finalización del sprint: 30/04/2021
+Finalización del Sprint: 30/04/2021
 
 Scrums diarios: martes y jueves 18 hs (30 min.)
 
@@ -21,13 +21,13 @@ Martes 20:
 Jueves 22:
 
 * Se creo la clase Reclamo y algunos datos del usuario.
-* Realizar correciones en la estructura del codigo para realizar correcciones.
+* Realizar correcciones en la estructura del código para realizar correcciones.
 * Lautaro: no poder Instalar la Base de Datos en su PC.
 
 Jueves 29:
 
-* Se ultimaron detalles en las correccion del codigo del proyecto
-* Poder dejar el codigo correcto para la realizacion del Proyecto
+* Se ultimaron detalles en las corrección del código del Proyecto
+* Poder dejar el código correcto para la realización del Proyecto
 
 
 ## Retrospectiva
