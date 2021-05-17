@@ -1,4 +1,4 @@
-Reunión de planificación día: 04/05/2021
+Reunión de planificación día: 05/04/2021
 
 Inicio del sprint: 05/04/2021
 
