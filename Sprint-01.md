@@ -6,7 +6,7 @@ Finalización del sprint: 16/04/2021
 
 Scrums diarios: martes y jueves 18 hs (30 min.)
 
-## Sprint 01
+## Sprint 
 
 * Configuración de entorno.
 * PetClinic.
