@@ -7,12 +7,12 @@ Finalización del Sprint: 28/05/2021
 Scrums diarios: martes y jueves 18 hs (30 min.)
 
 ## Sprint
-* Issue #1: Formulario de inicio de Reclamo
-* Issue #3: Modificar Reclamo
-* Issue #14: Carga de Cuadrilla
-* Issue #16: Modificar Cuadrilla
-* Issue #5: Carga de Operario
-* Issue #6:Eliminar Operario 
+* Issue [#30: Modificar conexión a base de datos](https://github.com/JSL-trabajofinal/jslRepo/issues/30#issue-894542541): 
+* Issue [#1: Alta de Reclamo](https://github.com/JSL-trabajofinal/jslRepo/issues/1#issue-892791715): 
+* Issue [#2: Baja de Reclamo](https://github.com/JSL-trabajofinal/jslRepo/issues/2#issue-892791789)
+* Issue [#3: Modificación de Reclamo](https://github.com/JSL-trabajofinal/jslRepo/issues/3#issue-892791899)
+* Issue [#5: Alta de Operario](https://github.com/JSL-trabajofinal/jslRepo/issues/5#issue-892792186)
+* Issue [#6: Baja de Operario](https://github.com/JSL-trabajofinal/jslRepo/issues/6#issue-892792233)
 
 ## Scrums diarios
 
