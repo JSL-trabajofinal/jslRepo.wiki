@@ -2,7 +2,7 @@ Reunión de planificación día: 03/05/2021, 21 hs
 
 Inicio del Sprint: 03/05/2021
 
-Finalización del Sprint: 10/05/2021
+Finalización del Sprint: 14/05/2021
 
 Scrums diarios: martes y jueves 18 hs (30 min.)
 
