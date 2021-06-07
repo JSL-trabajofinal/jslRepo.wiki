@@ -26,16 +26,16 @@ Scrums diarios: martes y jueves 18 hs (30 min.)
 
 ### Reunión día Martes 01/06/2021
 
-* ¿Que hicimos hasta el momento?: 
-* ¿Que planeamos hacer en los próximos días?: 
-* ¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?: 
+* ¿Que hicimos hasta el momento?: Estamos trabajando con la clase Alta de Usuario y Alta de operario.
+* ¿Que planeamos hacer en los próximos días?: Continuar con clase Alta de ayudante. 
+* ¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?: Lautaro: problemas de salud (positivo Covid-19).
 
 
 ### Reunión día Jueves 03/06/2021
 
-* ¿Que hicimos hasta el momento?:
-* ¿Que planeamos hacer en los próximos días?:
-* ¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:
+* ¿Que hicimos hasta el momento?: Terminamos con el ABM del operario.
+* ¿Que planeamos hacer en los próximos días?: Terminar ABM usuario.
+* ¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?: No por el momento.
 
 ### Reunión día Martes 08/06/2021
 
