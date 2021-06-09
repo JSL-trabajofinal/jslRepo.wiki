@@ -39,9 +39,9 @@ Scrums diarios: martes y jueves 18 hs (30 min.)
 
 ### Reunión día Martes 08/06/2021
 
-* ¿Que hicimos hasta el momento?:
-* ¿Que planeamos hacer en los próximos días?:
-* ¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:
+* ¿Que hicimos hasta el momento?: Terminamos ABM usuario
+* ¿Que planeamos hacer en los próximos días?: Avanzar con ABM ayudante, corregir ABM Reclamos
+* ¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?: No por el momento.
 
 ### Reunión día Jueves 10/06/2021
 
