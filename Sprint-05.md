@@ -40,20 +40,23 @@ Scrums diarios: martes y jueves 18 hs (30 min.)
 ### Reunión día Martes 08/06/2021
 
 * ¿Que hicimos hasta el momento?: Terminamos ABM usuario
-* ¿Que planeamos hacer en los próximos días?: Avanzar con ABM ayudante, corregir ABM Reclamos
+* ¿Que planeamos hacer en los próximos días?: Avanzar con ABM ayudante, corregir ABM Reclamos.
 * ¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?: No por el momento.
 
 ### Reunión día Jueves 10/06/2021
 
-* ¿Que hicimos hasta el momento?:
-* ¿Que planeamos hacer en los próximos días?:
-* ¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:
+* ¿Que hicimos hasta el momento?:Se termino con ABM Ayudante.
+* ¿Que planeamos hacer en los próximos días?: Corregir ABM Reclamos.
+* ¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:Baja de un compañero en el grupo
 
 ### Revisión
-
-
+Se pudo completar las Issues que teniamos planeada para este Sprint y una pequeña cantidad que no teniamos prevista.
+Tambien se sufrio la baja de un compañero en el grupo con lo que nos tuvimos que reacondicionar para poder realizar las
+tareas correctamente.
 
 ### Retrospectiva
+
+Nos comprometimos a terminar este sprint y nos fue bien con los tiempos. Hay una buena y fluida comunicación en el equipo. Tener en cuenta para los próximos commits la convención --> "Issue #XX: Se realizo tal cosa.."
 
 
 
