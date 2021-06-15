@@ -44,7 +44,7 @@ Jueves 24:
 * ¿Que planeamos hacer en los próximos días?
 * ¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas? 
 
-###Revision
+### Revision
 
 ### Retrospectiva
 
