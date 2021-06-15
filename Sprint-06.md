@@ -8,41 +8,41 @@ Scrums diarios: martes y jueves 18 hs (30 min.)
 
 ## Sprint
 
-*revisar mapeo de usuario y reclamo
-*refactorizacion ABM Tecnico 
-*Creacion y confeccion de Reportes (Issue https://github.com/JSL-trabajofinal/jslRepo/issues/28#issue-892798036)
+* revisar mapeo de usuario y reclamo
+* refactorizacion ABM Tecnico 
+* Creacion y confeccion de Reportes (Issue https://github.com/JSL-trabajofinal/jslRepo/issues/28#issue-892798036)
 
 ###ABM Cuadrilla
-*Issue https://github.com/JSL-trabajofinal/jslRepo/issues/16#issue-892793769
-*Issue https://github.com/JSL-trabajofinal/jslRepo/issues/15#issue-892793686
-*Issue https://github.com/JSL-trabajofinal/jslRepo/issues/14#issue-892793633
-*Issue https://github.com/JSL-trabajofinal/jslRepo/issues/21#issue-892794725
+* Issue https://github.com/JSL-trabajofinal/jslRepo/issues/16#issue-892793769
+* Issue https://github.com/JSL-trabajofinal/jslRepo/issues/15#issue-892793686
+* Issue https://github.com/JSL-trabajofinal/jslRepo/issues/14#issue-892793633
+* Issue https://github.com/JSL-trabajofinal/jslRepo/issues/21#issue-892794725
 
 ## Scrums diarios
 
 Martes 15:
 
-*¿Que hicimos hasta el momento?
-*¿Que planeamos hacer en los próximos días?
-*¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?
+* ¿Que hicimos hasta el momento?
+* ¿Que planeamos hacer en los próximos días?
+* ¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?
 
 Jueves 17:
 
-*¿Que hicimos hasta el momento?
-*¿Que planeamos hacer en los próximos días?
-*¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?
+* ¿Que hicimos hasta el momento?
+* ¿Que planeamos hacer en los próximos días?
+* ¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?
 
 Martes 22:
 
-*¿Que hicimos hasta el momento? 
-*¿Que planeamos hacer en los próximos días?
-*¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?
+* ¿Que hicimos hasta el momento? 
+* ¿Que planeamos hacer en los próximos días?
+* ¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?
 
 Jueves 24:
 
-*¿Que hicimos hasta el momento? 
-*¿Que planeamos hacer en los próximos días?
-*¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas? 
+* ¿Que hicimos hasta el momento? 
+* ¿Que planeamos hacer en los próximos días?
+* ¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas? 
 
 ###Revision
 
