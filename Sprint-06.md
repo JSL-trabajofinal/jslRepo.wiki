@@ -10,13 +10,13 @@ Scrums diarios: martes y jueves 18 hs (30 min.)
 
 * revisar mapeo de usuario y reclamo
 * refactorizacion ABM Tecnico 
-* Creacion y confeccion de Reportes (Issue https://github.com/JSL-trabajofinal/jslRepo/issues/28#issue-892798036)
+* Creacion y confeccion de Reportes ( Issue [#28: Imprimir Reclamo](https://github.com/JSL-trabajofinal/jslRepo/issues/28#issue-892798036))
 
 ###ABM Cuadrilla
-* Issue https://github.com/JSL-trabajofinal/jslRepo/issues/16#issue-892793769
-* Issue https://github.com/JSL-trabajofinal/jslRepo/issues/15#issue-892793686
-* Issue https://github.com/JSL-trabajofinal/jslRepo/issues/14#issue-892793633
-* Issue https://github.com/JSL-trabajofinal/jslRepo/issues/21#issue-892794725
+* Issue [#16: Modificacion de Cuadrilla](https://github.com/JSL-trabajofinal/jslRepo/issues/16#issue-892793769)
+* Issue [#15: Baja Cuadrilla](https://github.com/JSL-trabajofinal/jslRepo/issues/15#issue-892793686)
+* Issue [#14: Alta Cuadrilla](https://github.com/JSL-trabajofinal/jslRepo/issues/14#issue-892793633)
+* Issue [#21: Listar Cuadrilla](https://github.com/JSL-trabajofinal/jslRepo/issues/21#issue-892794725)
 
 ## Scrums diarios
 
