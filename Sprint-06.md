@@ -12,7 +12,7 @@ Scrums diarios: martes y jueves 18 hs (30 min.)
 * refactorizacion ABM Tecnico 
 * Creacion y confeccion de Reportes ( Issue [#28: Imprimir Reclamo](https://github.com/JSL-trabajofinal/jslRepo/issues/28#issue-892798036))
 
-###ABM Cuadrilla
+### ABM Cuadrilla
 * Issue [#16: Modificacion de Cuadrilla](https://github.com/JSL-trabajofinal/jslRepo/issues/16#issue-892793769)
 * Issue [#15: Baja Cuadrilla](https://github.com/JSL-trabajofinal/jslRepo/issues/15#issue-892793686)
 * Issue [#14: Alta Cuadrilla](https://github.com/JSL-trabajofinal/jslRepo/issues/14#issue-892793633)
