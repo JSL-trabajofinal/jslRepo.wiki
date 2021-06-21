@@ -22,27 +22,27 @@ Scrums diarios: martes y jueves 18 hs (30 min.)
 
 Martes 15:
 
-* ¿Que hicimos hasta el momento?
-* ¿Que planeamos hacer en los próximos días?
-* ¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?
+* ¿Que hicimos hasta el momento?: Terminamos Terminamos AMB usuarios.
+* ¿Que planeamos hacer en los próximos días? Revisar mapeo de la clase Usuario y Reclamo, avanzar con ABM cuadrilla
+* ¿Tenemos algún inconveniente que nos impida realizar llevar a cabo las tareas? Jorge: recuperatorio Programación Web.
 
 Jueves 17:
 
-* ¿Que hicimos hasta el momento?
-* ¿Que planeamos hacer en los próximos días?
-* ¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?
+* ¿Que hicimos hasta el momento? Avanzamos con AMB cuadrilla. Revisar documentación de ORM Datanucleus. 
+* ¿Que planeamos hacer en los próximos días? Terminar AMB cuadrilla. Encontrar y corregir el error de mapeo de usuario y reclamo.
+* ¿Tenemos algún inconveniente que nos impida realizar llevar a cabo las tareas? No por el momento.
 
 Martes 22:
 
 * ¿Que hicimos hasta el momento? 
 * ¿Que planeamos hacer en los próximos días?
-* ¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?
+* ¿Tenemos algún inconveniente que nos impida realizar llevar a cabo las tareas?
 
 Jueves 24:
 
 * ¿Que hicimos hasta el momento? 
 * ¿Que planeamos hacer en los próximos días?
-* ¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas? 
+* ¿Tenemos algún inconveniente que nos impida realizar llevar a cabo las tareas? 
 
 ### Revision
 
