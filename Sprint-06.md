@@ -34,17 +34,19 @@ Jueves 17:
 
 Martes 22:
 
-* ¿Que hicimos hasta el momento? 
-* ¿Que planeamos hacer en los próximos días?
-* ¿Tenemos algún inconveniente que nos impida realizar llevar a cabo las tareas?
+* ¿Que hicimos hasta el momento? Refactorizacion de Paquete de Usuario
+* ¿Que planeamos hacer en los próximos días? Refactorizacion de Paquete Reclamos
+* ¿Tenemos algún inconveniente que nos impida realizar llevar a cabo las tareas? No por el momento.
 
 Jueves 24:
 
-* ¿Que hicimos hasta el momento? 
-* ¿Que planeamos hacer en los próximos días?
-* ¿Tenemos algún inconveniente que nos impida realizar llevar a cabo las tareas? 
+* ¿Que hicimos hasta el momento? Refactorizacion de Paquete de Reclamos
+* ¿Que planeamos hacer en los próximos días? Se verifica con Listado de Issues a completar para poder continuar con las tareas correspondientes
+* ¿Tenemos algún inconveniente que nos impida realizar llevar a cabo las tareas? No por el momento
 
 ### Revision
+Se nos complico un poco con las refactorizaciones por que tuvimos que realizar domificaciones en algunas clases que no estaban contempladas
 
 ### Retrospectiva
+Estamos realizando refactorizaciones de los paquetes para poder dejar el codigo lo mas limpio posible y para poder ordenar los estados de los reclamos tambien para poder listar los mismos de manera que queden ordenados y con una mejor lectura tanto en el codigo como en la visualizacion de los mismos.
 
