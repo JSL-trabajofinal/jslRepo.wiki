@@ -45,7 +45,7 @@ Jueves 24:
 * ¿Tenemos algún inconveniente que nos impida realizar llevar a cabo las tareas? No por el momento
 
 ### Revision
-Se nos complico un poco con las refactorizaciones por que tuvimos que realizar domificaciones en algunas clases que no estaban contempladas
+Se nos complico un poco con las refactorizaciones por que tuvimos que realizar modificaciones en algunas clases que no estaban contempladas
 
 ### Retrospectiva
 Estamos realizando refactorizaciones de los paquetes para poder dejar el codigo lo mas limpio posible y para poder ordenar los estados de los reclamos tambien para poder listar los mismos de manera que queden ordenados y con una mejor lectura tanto en el codigo como en la visualizacion de los mismos.
