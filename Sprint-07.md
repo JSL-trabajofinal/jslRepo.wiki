@@ -40,7 +40,7 @@ Jueves 08:
 * ¿Que planeamos hacer en los próximos días?
 * ¿Tenemos algún inconveniente que nos impida realizar llevar a cabo las tareas?
 
-##Revision
+## Revision
 
 
 ## Retrospectiva
