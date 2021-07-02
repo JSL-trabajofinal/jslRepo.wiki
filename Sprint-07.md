@@ -11,6 +11,7 @@ Scrums diarios: martes y jueves 18 hs (30 min.)
 * Issue [#36: Mapeo de Cuadrilla y Tecnico](https://github.com/JSL-trabajofinal/jslRepo/issues/36#issue-932025626)
 * Issue [#37: Mapeo de Cuadrilla y Ayudante](https://github.com/JSL-trabajofinal/jslRepo/issues/37#issue-932025744)
 * Issue [#38: Mapeo de Cuadrilla y Reclamo](https://github.com/JSL-trabajofinal/jslRepo/issues/38#issue-932026166)
+* Issue [#45: Asignacion de Estados de Reclamo](https://github.com/JSL-trabajofinal/jslRepo/issues/45#issue-935307683)
 
 ## Scrums diarios
 
