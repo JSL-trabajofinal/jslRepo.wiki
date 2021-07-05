@@ -17,16 +17,16 @@ Scrums diarios: martes y jueves 18 hs (30 min.)
 
 Martes 29:
 
-* ¿Que hicimos hasta el momento?
-* ¿Que planeamos hacer en los próximos días?
-* ¿Tenemos algún inconveniente que nos impida realizar llevar a cabo las tareas?
+* ¿Que hicimos hasta el momento? Issue [#35: Mapeo de Usuario y Reclamo](https://github.com/JSL-trabajofinal/jslRepo/issues/35#issue-932025416)
+* ¿Que planeamos hacer en los próximos días? Hacer el mapeo de las clases correspondientes
+* ¿Tenemos algún inconveniente que nos impida realizar llevar a cabo las tareas? Problemas con la Vacunacion de Jorge
 
 
 Jueves 01:
 
-* ¿Que hicimos hasta el momento?
-* ¿Que planeamos hacer en los próximos días?
-* ¿Tenemos algún inconveniente que nos impida realizar llevar a cabo las tareas?
+* ¿Que hicimos hasta el momento? Se corrigen errores en el mapeo de clase Usuario y Reclamo
+* ¿Que planeamos hacer en los próximos días? Seguir con el mapeo de las clases
+* ¿Tenemos algún inconveniente que nos impida realizar llevar a cabo las tareas? No por el momento.
 
 Martes 06:
 
