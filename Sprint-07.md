@@ -48,7 +48,7 @@ Avanzamos con el mapeo de Usuario-Reclamo.
 - Si bien no llegamos a cumplir todas las issues, resolvimos un mapeo que nos servirá para resolver los restantes.
 
 ### A mejorar
-- 
+- Estimar mejor las issues para llegar a cumplirlas todas dentro del sprint.
 
 ### Problemas
-- Algunas clases necesitan refactorizarse para poder realizar el mapeo.
+- Algunas clases necesitan refactorizarse para poder realizar el mapeo, esto nos quito tiempo para poder cumplir con todas las issues.
