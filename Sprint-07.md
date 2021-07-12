@@ -30,25 +30,25 @@ Jueves 01:
 
 Martes 06:
 
-* ¿Que hicimos hasta el momento?
-* ¿Que planeamos hacer en los próximos días?
-* ¿Tenemos algún inconveniente que nos impida realizar llevar a cabo las tareas?
+* ¿Que hicimos hasta el momento? Se deja funcional el mapeo de Usuario y Reclamo.
+* ¿Que planeamos hacer en los próximos días? Avanzar con el mapeo de Cuadrilla con Técnico, Ayudante y Reclamo.
+* ¿Tenemos algún inconveniente que nos impida realizar llevar a cabo las tareas? No por el momento.
 
 Jueves 08:
 
-* ¿Que hicimos hasta el momento?
-* ¿Que planeamos hacer en los próximos días?
-* ¿Tenemos algún inconveniente que nos impida realizar llevar a cabo las tareas?
+* ¿Que hicimos hasta el momento? Empezamos a trabajar los mapeos de la clase Cuadrilla.
+* ¿Que planeamos hacer en los próximos días? Terminar mapeos y avanzar con la asignación de Estados de Reclamos.
+* ¿Tenemos algún inconveniente que nos impida realizar llevar a cabo las tareas? Debemos refactorizar la clase Técnico antes de avanzar con el mapeo.
 
 ## Revision
-
+Avanzamos con el mapeo de Usuario-Reclamo.
 
 ## Retrospectiva
 ### Bien
--
+- Si bien no llegamos a cumplir todas las issues, resolvimos un mapeo que nos servirá para resolver los restantes.
 
 ### A mejorar
--
+- 
 
 ### Problemas
--
+- Algunas clases necesitan refactorizarse para poder realizar el mapeo.
