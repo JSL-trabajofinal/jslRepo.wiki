@@ -1,0 +1,54 @@
+Reunión de planificación día: 12/06/2021, 21 hs
+
+Inicio del Sprint: 12/07/2021
+
+Finalización del Sprint: 23/07/2021
+
+Scrums diarios: martes y jueves 18 hs (30 min.)
+
+## Sprint
+
+* Issue [#46: Refactorización de Tecnico](https://github.com/JSL-trabajofinal/jslRepo/issues/46#issue-948084592)
+* Issue [#36: Mapeo de Cuadrilla y Tecnico](https://github.com/JSL-trabajofinal/jslRepo/issues/36#issue-932025626)
+* Issue [#37: Mapeo de Cuadrilla y Ayudante](https://github.com/JSL-trabajofinal/jslRepo/issues/37#issue-932025744)
+* Issue [#38: Mapeo de Cuadrilla y Reclamo](https://github.com/JSL-trabajofinal/jslRepo/issues/38#issue-932026166)
+* Issue [#45: Asignacion de Estados de Reclamo](https://github.com/JSL-trabajofinal/jslRepo/issues/45#issue-935307683)
+
+## Scrums diarios
+
+Martes 13:
+
+* ¿Que hicimos hasta el momento?: Comenzamos a trabajar con la Asignación de Estados de Reclamo.
+* ¿Que planeamos hacer en los próximos días? Terminar con la Asignación de Estados y avanzar con la refactorización de Técnico
+* ¿Tenemos algún inconveniente que nos impida realizar llevar a cabo las tareas?: No por el momento.
+
+
+Jueves 15:
+
+* ¿Que hicimos hasta el momento?: Terminamos la asignación de estados.
+* ¿Que planeamos hacer en los próximos días? Terminar la refactorización de clase técnico para avanzar con los mapeos.
+* ¿Tenemos algún inconveniente que nos impida realizar llevar a cabo las tareas? Final de programación web.
+
+Martes 20:
+
+* ¿Que hicimos hasta el momento?
+* ¿Que planeamos hacer en los próximos días?
+* ¿Tenemos algún inconveniente que nos impida realizar llevar a cabo las tareas?
+
+Jueves 22:
+
+* ¿Que hicimos hasta el momento?
+* ¿Que planeamos hacer en los próximos días?
+* ¿Tenemos algún inconveniente que nos impida realizar llevar a cabo las tareas?
+
+## Revisión
+
+
+## Retrospectiva
+### 
+
+
+### A mejorar
+
+
+### Problemas
