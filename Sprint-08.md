@@ -31,15 +31,15 @@ Jueves 15:
 
 Martes 20:
 
-* ¿Que hicimos hasta el momento?
-* ¿Que planeamos hacer en los próximos días?
-* ¿Tenemos algún inconveniente que nos impida realizar llevar a cabo las tareas?
+* ¿Que hicimos hasta el momento? Terminamos la refactorización de la clase Tecnico y estamos avanzando con el mapeo Cuadrilla Reclamo.
+* ¿Que planeamos hacer en los próximos días? Mapeo Cuadrilla Técnico, terminar el mapeo Cuadrilla Reclamo.
+* ¿Tenemos algún inconveniente que nos impida realizar llevar a cabo las tareas? No por el momento.
 
 Jueves 22:
 
-* ¿Que hicimos hasta el momento?
-* ¿Que planeamos hacer en los próximos días?
-* ¿Tenemos algún inconveniente que nos impida realizar llevar a cabo las tareas?
+* ¿Que hicimos hasta el momento? Estamos trabajando en el mapeo de Cuadrilla Técnico.
+* ¿Que planeamos hacer en los próximos días? Avanzar con el mapeo de Cuadrilla Ayudante.
+* ¿Tenemos algún inconveniente que nos impida realizar llevar a cabo las tareas? No por el momento.
 
 ## Revisión
 
