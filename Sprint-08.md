@@ -18,14 +18,14 @@ Scrums diarios: martes y jueves 18 hs (30 min.)
 
 Martes 13:
 
-* ¿Que hicimos hasta el momento?: Comenzamos a trabajar con la Asignación de Estados de Reclamo.
+* ¿Que hicimos hasta el momento? Comenzamos a trabajar con la Asignación de Estados de Reclamo.
 * ¿Que planeamos hacer en los próximos días? Terminar con la Asignación de Estados y avanzar con la refactorización de Técnico
-* ¿Tenemos algún inconveniente que nos impida realizar llevar a cabo las tareas?: No por el momento.
+* ¿Tenemos algún inconveniente que nos impida realizar llevar a cabo las tareas? No por el momento.
 
 
 Jueves 15:
 
-* ¿Que hicimos hasta el momento?: Terminamos la asignación de estados.
+* ¿Que hicimos hasta el momento? Terminamos la asignación de estados.
 * ¿Que planeamos hacer en los próximos días? Terminar la refactorización de clase técnico para avanzar con los mapeos.
 * ¿Tenemos algún inconveniente que nos impida realizar llevar a cabo las tareas? Final de programación web.
 
@@ -43,12 +43,17 @@ Jueves 22:
 
 ## Revisión
 
+Se avanzo con los mapeos de las clases para poder hacer la relacion entre las clases y asi poder tener los datos visibles entre ellas y poder hacer que el sistema funcione de manera correcta y coordinada para tener los datos relacionados.
 
 ## Retrospectiva
-### 
+### Bien
 
+Se avanzo con los mapeos para poder relacionar tanto las clases como las tablas en la BDD.
 
 ### A mejorar
 
+La vecidad de correccion de algunos errores para poder avanzar con algunos temas que se tienen pendientes para avanzar.
 
 ### Problemas
+
+Se tuvo un pequeño atraso debido a que tuvimos que rendir un final de otra materia y eso nos llevo algun tiempo para poder seguir con el proyecto y con la refactorizacion de algunas clases y asi tambien con los mapeos correspondientes de las clases. Esperamos que en los proximos dias poder continuar de mejor manera con el proyecto para poder seguir con los Sprint de mejor manera.
