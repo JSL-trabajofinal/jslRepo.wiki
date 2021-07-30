@@ -52,7 +52,7 @@ Se avanzo con los mapeos para poder relacionar tanto las clases como las tablas 
 
 ### A mejorar
 
-La vecidad de correccion de algunos errores para poder avanzar con algunos temas que se tienen pendientes para avanzar.
+La velocidad de correccion de algunos errores para poder avanzar con algunos temas que se tienen pendientes para avanzar.
 
 ### Problemas
 
