@@ -44,15 +44,14 @@ Jueves 05:
 * ¿Tenemos algún inconveniente que nos impida realizar llevar a cabo las tareas? No por el momento.
 
 ## Revisión
- 
+Refinamos las issues que venian de sprint anteriores, ya que detectamos que presentaban errores al momento de persistir datos. 
 
 ## Retrospectiva
-### Bien
-
+Los refinamientos nos llevaron más tiempo del pensando, y no pudimos terminar de definir los perfiles de usuario del sistema.
 
 
 ### A mejorar
-
+Como en el sprint anterior, debemos mejorar la velocidad en la detección y corrección de errores.
 
 ### Problemas
 
