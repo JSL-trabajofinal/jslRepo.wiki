@@ -11,7 +11,7 @@ Scrums diarios: martes y jueves 18 hs (30 min.)
 * Issue [#38: Mapeo de Cuadrilla y Reclamo](https://github.com/JSL-trabajofinal/jslRepo/issues/38#issue-932026166)
 * Issue [#39: Creación de Perfiles para los Usuarios del Sistema](https://github.com/JSL-trabajofinal/jslRepo/issues/39#issue-932027305)
 * Issue [#22: Listar Tecnicos](https://github.com/JSL-trabajofinal/jslRepo/issues/22#issue-892794775)
-* Issue [#46: Refactorizacion de Tecnicos](https://github.com/JSL-trabajofinal/jslRepo/issues/46#issue-948084592)
+* Issue [#46: Refactorización de Tecnicos](https://github.com/JSL-trabajofinal/jslRepo/issues/46#issue-948084592)
 * Issue [#27: Mostrar Operario](https://github.com/JSL-trabajofinal/jslRepo/issues/27#issue-892796528)
 
 
@@ -28,23 +28,23 @@ Martes 27:
 Jueves 29:
 
 * ¿Que hicimos hasta el momento? Terminamos el mapeo de Cuadrilla y Reclamos.
-* ¿Que planeamos hacer en los próximos días? Resolver persistencia de Tecnicos, leer y comprender la documentación de Security Module Realm para issue #39.
+* ¿Que planeamos hacer en los próximos días? Resolver persistencia de Técnicos, leer y comprender la documentación de Security Module Realm para issue #39.
 * ¿Tenemos algún inconveniente que nos impida realizar llevar a cabo las tareas? No por el momento.
 
 Martes 03:
 
-* ¿Que hicimos hasta el momento? 
-* ¿Que planeamos hacer en los próximos días? 
-* ¿Tenemos algún inconveniente que nos impida realizar llevar a cabo las tareas? 
+* ¿Que hicimos hasta el momento? Estamos resolviendo la persistencia de datos en la base.
+* ¿Que planeamos hacer en los próximos días? Avanzar con Issue #39, y refinamiento de Issue #27 y #22.
+* ¿Tenemos algún inconveniente que nos impida realizar llevar a cabo las tareas? No por el momento.
 
 Jueves 05:
 
-* ¿Que hicimos hasta el momento? 
-* ¿Que planeamos hacer en los próximos días? 
-* ¿Tenemos algún inconveniente que nos impida realizar llevar a cabo las tareas? 
+* ¿Que hicimos hasta el momento? Estamos trabajando en el refinamiento de las Issues #27 y #22
+* ¿Que planeamos hacer en los próximos días? Definir los perfiles para los usuarios del sistema.
+* ¿Tenemos algún inconveniente que nos impida realizar llevar a cabo las tareas? No por el momento.
 
 ## Revisión
-
+ 
 
 ## Retrospectiva
 ### Bien
