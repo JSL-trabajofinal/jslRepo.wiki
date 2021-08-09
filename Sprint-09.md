@@ -53,5 +53,6 @@ Los refinamientos nos llevaron más tiempo del pensando, y no pudimos terminar d
 ### A mejorar
 Como en el sprint anterior, debemos mejorar la velocidad en la detección y corrección de errores.
 
+
 ### Problemas
 
