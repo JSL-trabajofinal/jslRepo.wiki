@@ -55,4 +55,4 @@ Como en el sprint anterior, debemos mejorar la velocidad en la detección y corr
 
 
 ### Problemas
-
+Los errores sobre issues pasadas nos quitaron tiempo para la issue #39.
