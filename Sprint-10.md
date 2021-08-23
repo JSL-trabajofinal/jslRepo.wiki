@@ -34,18 +34,15 @@ Martes 17:
 
 Jueves 19:
 
-* ¿Que hicimos hasta el momento?
-* ¿Que planeamos hacer en los próximos días?
-* ¿Tenemos algún inconveniente que nos impida realizar llevar a cabo las tareas?
+* ¿Que hicimos hasta el momento? Estamos trabajando en la issue #39.
+* ¿Que planeamos hacer en los próximos días? Implementar shiro. 
+* ¿Tenemos algún inconveniente que nos impida realizar llevar a cabo las tareas? No por el momento.
 
 ## Revisión
+Avanzamos con las issues planteadas para este sprint, a excepción de la issue #39.
 
 ## Retrospectiva
-### Bien
--
+- Entender el framework de Apache Shiro nos llevo más tiempo de lo pensado, lo que nos demoró en las otras issues.
 
 ### A mejorar
--
-
-### Problemas
--
+- Debemos optimizar el tiempo y enfocarnos en las issues que más tiempo y esfuerzo nos demandan.
