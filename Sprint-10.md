@@ -16,21 +16,21 @@ Scrums diarios: martes y jueves 18 hs (30 min.)
 
 Martes 10:
 
-* ¿Que hicimos hasta el momento?
-* ¿Que planeamos hacer en los próximos días?
-* ¿Tenemos algún inconveniente que nos impida realizar llevar a cabo las tareas?
+* ¿Que hicimos hasta el momento? Terminamos de refinar la issue #22.
+* ¿Que planeamos hacer en los próximos días? Terminar de refinar la issue #27.
+* ¿Tenemos algún inconveniente que nos impida realizar llevar a cabo las tareas? No por el momento.
 
 Jueves 12:
 
-* ¿Que hicimos hasta el momento?
-* ¿Que planeamos hacer en los próximos días?
-* ¿Tenemos algún inconveniente que nos impida realizar llevar a cabo las tareas?
+* ¿Que hicimos hasta el momento? Estamos refinando la issue #27 y corrigiendo algunos errores de la issue #46.
+* ¿Que planeamos hacer en los próximos días? Refinar el mapeo de los reclamos y las cuadrillas.
+* ¿Tenemos algún inconveniente que nos impida realizar llevar a cabo las tareas? No por el momento.
 
 Martes 17:
 
-* ¿Que hicimos hasta el momento?
-* ¿Que planeamos hacer en los próximos días?
-* ¿Tenemos algún inconveniente que nos impida realizar llevar a cabo las tareas?
+* ¿Que hicimos hasta el momento? Corregimos los errores de la issue #46 y refinamos la issue #27.
+* ¿Que planeamos hacer en los próximos días? Retomar la issue #39 para definir los roles y permisos.
+* ¿Tenemos algún inconveniente que nos impida realizar llevar a cabo las tareas? No por el momento.
 
 Jueves 19:
 
