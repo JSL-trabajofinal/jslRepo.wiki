@@ -7,11 +7,11 @@ Finalización del Sprint: 03/09/2021
 Scrums diarios: martes y jueves 18 hs (30 min.)
 
 ## Sprint
-* Issue[#40: Refactorizacion de Usuario] (https://github.com/JSL-trabajofinal/jslRepo/issues/40#issue-932053552)
-* Issue[#38: Mapeo Cuadrilla y Reclamo] (https://github.com/JSL-trabajofinal/jslRepo/issues/38#issue-932026166)
-* Issue[#42: Refactorizacion Ayudantes] (https://github.com/JSL-trabajofinal/jslRepo/issues/42#issue-932053753)
-* Issue[#44: Refactorizacion Operadores] (https://github.com/JSL-trabajofinal/jslRepo/issues/44#issue-932053967)
-* Issue[#47: Implementacion de Apache Shiro] (https://github.com/JSL-trabajofinal/jslRepo/issues/47#issue-983258199)
+* Issue [#40: Refactorizacion de Usuario](https://github.com/JSL-trabajofinal/jslRepo/issues/40#issue-932053552)
+* Issue [#38: Mapeo Cuadrilla y Reclamo](https://github.com/JSL-trabajofinal/jslRepo/issues/38#issue-932026166)
+* Issue [#42: Refactorizacion Ayudantes](https://github.com/JSL-trabajofinal/jslRepo/issues/42#issue-932053753)
+* Issue [#44: Refactorizacion Operadores](https://github.com/JSL-trabajofinal/jslRepo/issues/44#issue-932053967)
+* Issue [#47: Implementacion de Apache Shiro](https://github.com/JSL-trabajofinal/jslRepo/issues/47#issue-983258199)
 
 ## Scrums diarios
 
