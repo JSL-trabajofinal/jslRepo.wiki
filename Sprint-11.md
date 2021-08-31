@@ -12,6 +12,7 @@ Scrums diarios: martes y jueves 18 hs (30 min.)
 * Issue [#42: Refactorizacion Ayudantes](https://github.com/JSL-trabajofinal/jslRepo/issues/42#issue-932053753)
 * Issue [#44: Refactorizacion Operadores](https://github.com/JSL-trabajofinal/jslRepo/issues/44#issue-932053967)
 * Issue [#47: Implementacion de Apache Shiro](https://github.com/JSL-trabajofinal/jslRepo/issues/47#issue-983258199)
+* Issue [#39: Creacion de Perfiles para los Usuarios del Sistema](https://github.com/JSL-trabajofinal/jslRepo/issues/39#issue-932027305)
 
 ## Scrums diarios
 
