@@ -9,7 +9,7 @@ Scrums diarios: martes y jueves 18 hs (30 min.)
 ## Sprint
 * Issue [#38: Mapeo Cuadrilla y Reclamo](https://github.com/JSL-trabajofinal/jslRepo/issues/38#issue-932026166)
 * Issue [#39: Creacion de Perfiles para los Usuarios del Sistema](https://github.com/JSL-trabajofinal/jslRepo/issues/39#issue-932027305)
-* Issue [#39: Creacion de Perfiles para los Usuarios del Sistema](https://github.com/JSL-trabajofinal/jslRepo/issues/39#issue-932027305)
+* Issue [#29: Generar APK para el Sistema](https://github.com/JSL-trabajofinal/jslRepo/issues/29#issue-892803146)
 
 ## Scrums diarios
 
