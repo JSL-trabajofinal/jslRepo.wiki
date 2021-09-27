@@ -27,20 +27,24 @@ Jueves 09:
 
 Martes 14:
 
-* ¿Qué hicimos hasta el momento?
-* ¿Qué planeamos hacer en los próximos días?
-* ¿Tenemos algún inconveniente que nos impida realizar llevar a cabo las tareas?
+* ¿Qué hicimos hasta el momento? Estamos refinando la issue 38, no persiste en tabla correcta. 
+* ¿Qué planeamos hacer en los próximos días? Corregir el error de la issue 38 y avanzar con la issue 29.
+* ¿Tenemos algún inconveniente que nos impida realizar llevar a cabo las tareas? No por el momento.
 
 Jueves 16:
 
-* ¿Qué hicimos hasta el momento? 
-* ¿Qué planeamos hacer en los próximos días? 
-* ¿Tenemos algún inconveniente que nos impida realizar llevar a cabo las tareas?
+* ¿Qué hicimos hasta el momento? Seguimos trabajando la issue 38.
+* ¿Qué planeamos hacer en los próximos días? Terminar con la issue 38.
+* ¿Tenemos algún inconveniente que nos impida realizar llevar a cabo las tareas? No podemos avanzar con la issue 29 hasta no implementar Jasper Reports.
 
 ## Revisión
 
+Definimos los roles y permisos implementando shiro, refinamos issue 38, no pudimos avanzar con la issue 29.
 
 ## Retrospectiva
 
+Planteamos una issue (#29) sobre la cual aún no podíamos avanzar ya que antes debíamos implementar jasper reports.
+
 ### A mejorar
 
+Tenemos que definir mejor las issues sobre las que vamos a trabajar en el sprint, tenemos que definir mejor la prioridad.
