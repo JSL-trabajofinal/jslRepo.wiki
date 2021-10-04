@@ -7,9 +7,9 @@ Finalización del Sprint: 15/10/2021
 Scrums diarios: martes y jueves 18 hs (30 min.)
 
 ## Sprint
-* Issue [# ](https://github.com/JSL-trabajofinal/jslRepo/issues)
-* Issue [#50:Reporte de Reclamos](https://github.com/JSL-trabajofinal/jslRepo/issues/50#issue-1015702022)
-* Issue [# ](https://github.com/JSL-trabajofinal/jslRepo/issues)
+* Issue [#38: Mapeo Cuadrilla y Reclamo ](https://github.com/JSL-trabajofinal/jslRepo/issues/38#issue-932026166)
+* Issue [#50: Reporte de Reclamos](https://github.com/JSL-trabajofinal/jslRepo/issues/50#issue-1015702022)
+* Issue [#29: Generar APK para el Sistema](https://github.com/JSL-trabajofinal/jslRepo/issues/29#issue-892803146)
 
 ## Scrums diarios
 
