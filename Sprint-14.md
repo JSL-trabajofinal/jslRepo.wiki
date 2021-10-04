@@ -8,7 +8,7 @@ Scrums diarios: martes y jueves 18 hs (30 min.)
 
 ## Sprint
 * Issue [# ](https://github.com/JSL-trabajofinal/jslRepo/issues)
-* Issue [# ](https://github.com/JSL-trabajofinal/jslRepo/issues)
+* Issue [#50:Reporte de Reclamos](https://github.com/JSL-trabajofinal/jslRepo/issues/50#issue-1015702022)
 * Issue [# ](https://github.com/JSL-trabajofinal/jslRepo/issues)
 
 ## Scrums diarios
