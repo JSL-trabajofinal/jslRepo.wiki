@@ -1,8 +1,8 @@
-Reunión de planificación día: 23/08/2021, 21 hs
+Reunión de planificación día: 04/10/2021, 21 hs
 
-Inicio del Sprint: 06/09/2021
+Inicio del Sprint: 04/10/2021
 
-Finalización del Sprint: 17/09/2021
+Finalización del Sprint: 15/10/2021
 
 Scrums diarios: martes y jueves 18 hs (30 min.)
 
@@ -13,25 +13,25 @@ Scrums diarios: martes y jueves 18 hs (30 min.)
 
 ## Scrums diarios
 
-Martes 07:
+Martes 05:
 
 * ¿Qué hicimos hasta el momento?.
 * ¿Qué planeamos hacer en los próximos días?.
 * ¿Tenemos algún inconveniente que nos impida realizar llevar a cabo las tareas?.
 
-Jueves 09:
+Jueves 07:
 
 * ¿Qué hicimos hasta el momento?.
 * ¿Qué planeamos hacer en los próximos días?.
 * ¿Tenemos algún inconveniente que nos impida realizar llevar a cabo las tareas?.
 
-Martes 14:
+Martes 12:
 
 * ¿Qué hicimos hasta el momento?.
 * ¿Qué planeamos hacer en los próximos días?.
 * ¿Tenemos algún inconveniente que nos impida realizar llevar a cabo las tareas?.
 
-Jueves 16:
+Jueves 14:
 
 * ¿Qué hicimos hasta el momento?.
 * ¿Qué planeamos hacer en los próximos días?.
