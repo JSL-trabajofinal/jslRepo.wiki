@@ -16,15 +16,15 @@ Scrums diarios: martes y jueves 18 hs (30 min.)
 
 Martes 19:
 
-* ¿Qué hicimos hasta el momento?.
-* ¿Qué planeamos hacer en los próximos días?.
-* ¿Tenemos algún inconveniente que nos impida realizar llevar a cabo las tareas?.
+* ¿Qué hicimos hasta el momento?. Detectamos los errores que debemos corregir.
+* ¿Qué planeamos hacer en los próximos días?. Corregir los errores que hacen que los datos persistan de manera incorrecta.
+* ¿Tenemos algún inconveniente que nos impida realizar llevar a cabo las tareas?. No por el momento.
 
 Jueves 21:
 
-* ¿Qué hicimos hasta el momento?.
-* ¿Qué planeamos hacer en los próximos días?.
-* ¿Tenemos algún inconveniente que nos impida realizar llevar a cabo las tareas?.
+* ¿Qué hicimos hasta el momento?. Corregimos los errores detectados y estamos refactorizando el paquete Usuario.
+* ¿Qué planeamos hacer en los próximos días?. Terminar la refactorización e implementar al menos un reporte.
+* ¿Tenemos algún inconveniente que nos impida realizar llevar a cabo las tareas?. No por el momento.
 
 Martes 26:
 
