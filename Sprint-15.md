@@ -28,20 +28,21 @@ Jueves 21:
 
 Martes 26:
 
-* ¿Qué hicimos hasta el momento?.
-* ¿Qué planeamos hacer en los próximos días?.
-* ¿Tenemos algún inconveniente que nos impida realizar llevar a cabo las tareas?.
+* ¿Qué hicimos hasta el momento?. Terminamos con la Refactorizacion de la clase usuario y corregimos bastantes errores de codigo.
+* ¿Qué planeamos hacer en los próximos días?. Comenzar con los reportes y comenzar con la APK para celulres
+* ¿Tenemos algún inconveniente que nos impida realizar llevar a cabo las tareas?. No por el momento.
 
 Jueves 28:
 
-* ¿Qué hicimos hasta el momento?.
-* ¿Qué planeamos hacer en los próximos días?.
-* ¿Tenemos algún inconveniente que nos impida realizar llevar a cabo las tareas?.
+* ¿Qué hicimos hasta el momento?.Comenzamos con los reportes y con la APK para poder implementarlo.
+* ¿Qué planeamos hacer en los próximos días?. Implementar 3 reportes y avanzar con la APK
+* ¿Tenemos algún inconveniente que nos impida realizar llevar a cabo las tareas?. No por el momento
 
 ## Revisión
-
+Pudimos avanzar bastante con la refactorizacion del codigo y la correccion de errores que teniamos.
 
 ## Retrospectiva
-
+Pudimos avanzar rapidamente con la refactirizaciones correspondientes y con la correccion de errores. Comenzamos con los reportes y con el desarrollo de la APK para celular para poder avanzar con lo necesario. Aun nos falta pulir algunas cosas mas que nada para mejorar la visualizacion del projecto
 
 ### A mejorar
+Mejorar la lectura del codigo para poder hacer la correccion errores necesarias a tiempo y poder hacer los cambios a tiempo.
