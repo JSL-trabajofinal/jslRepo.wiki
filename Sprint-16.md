@@ -27,18 +27,21 @@ Jueves 04:
 
 Martes 09:
 
-* ¿Qué hicimos hasta el momento?.
-* ¿Qué planeamos hacer en los próximos días?.
-* ¿Tenemos algún inconveniente que nos impida realizar llevar a cabo las tareas?.
+* ¿Qué hicimos hasta el momento?Terminamos login de la apk.
+* ¿Qué planeamos hacer en los próximos días? Avanzar con los reportes.
+* ¿Tenemos algún inconveniente que nos impida realizar llevar a cabo las tareas?No por el momento.
 
 Jueves 11:
 
-* ¿Qué hicimos hasta el momento?.
-* ¿Qué planeamos hacer en los próximos días?.
-* ¿Tenemos algún inconveniente que nos impida realizar llevar a cabo las tareas?.
+* ¿Qué hicimos hasta el momento?Sergio: avanzar con reportes. Jorge: avanzar con las clases de la apk.
+* ¿Qué planeamos hacer en los próximos días? Terminar reportes, avanzar con la clase planilla de cuadrilla en apk.
+* ¿Tenemos algún inconveniente que nos impida realizar llevar a cabo las tareas? No por el momento.
 
 ## Revisión
+Avanzamos con la issue de la apk.
 
 ## Retrospectiva
+Si bien avanzamos con la apk, la issue de los reportes lleva varios sprint y aún no esta resuelta.
 
 ### A mejorar
+Debemos aumentar el velocity porque no vamos a llegar a la fecha de presentación.
