@@ -28,18 +28,21 @@ Jueves 13:
 
 Martes 18:
 
-* ¿Qué hicimos hasta el momento?
-* ¿Qué planeamos hacer en los próximos días?
-* ¿Tenemos algún inconveniente que nos impida realizar llevar a cabo las tareas?
+* ¿Qué hicimos hasta el momento? Estamos avanzando con los reportes resolviendo dependencias.
+* ¿Qué planeamos hacer en los próximos días? Dejar funcionando la dependencia de Jasperreports.
+* ¿Tenemos algún inconveniente que nos impida realizar llevar a cabo las tareas? No podemos avanzar con la issue 50 hasta no resolver las dependecias de Jasperreports.
 
 Jueves 20:
 
-* ¿Qué hicimos hasta el momento?.
-* ¿Qué planeamos hacer en los próximos días?.
-* ¿Tenemos algún inconveniente que nos impida realizar llevar a cabo las tareas?.
+* ¿Qué hicimos hasta el momento? Determinamos que el problema con Jasper, es porque no existe la dependencia en el repo central de Maven.
+* ¿Qué planeamos hacer en los próximos días? Investigar para configurar el repositorio central de Maven y agregar dependencia de Jasper.
+* ¿Tenemos algún inconveniente que nos impida realizar llevar a cabo las tareas? No por el momento.
 
 ## Revisión
+No terminamos con las issues propuestas.
 
 ## Retrospectiva
+Si bien pudimos identificar el problema con la dependencia de Jasperreports, perdimos demasiado tiempo motivo por el cual a la fecha no pudimos avanzar con los reportes.
 
 ### A mejorar
+Debemos centrarnos en las issue 49, que es la base para poder avanzar con los reportes específicos.
