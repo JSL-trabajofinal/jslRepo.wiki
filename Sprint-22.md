@@ -30,9 +30,9 @@ Jueves 27:
 
 Martes 01:
 
-* ¿Qué hicimos hasta el momento?
-* ¿Qué planeamos hacer en los próximos días?
-* ¿Tenemos algún inconveniente que nos impida realizar llevar a cabo las tareas?
+* ¿Qué hicimos hasta el momento?. Issue #50, #56 y #57 Reportes. Se termino con los reportes y se avanzo con mejoras esteticas
+* ¿Qué planeamos hacer en los próximos días?. Revisar APK y corregir bugs diversos
+* ¿Tenemos algún inconveniente que nos impida realizar llevar a cabo las tareas? No por el momento.
 
 Jueves 03:
 
