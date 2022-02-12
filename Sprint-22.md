@@ -36,13 +36,15 @@ Martes 01:
 
 Jueves 03:
 
-* ¿Qué hicimos hasta el momento?
-* ¿Qué planeamos hacer en los próximos días?
-* ¿Tenemos algún inconveniente que nos impida realizar llevar a cabo las tareas? 
+* ¿Qué hicimos hasta el momento?. Se corrigio APK y se continua con mejoras esteticas en el sistema, y se cambia pagina de inicio.
+* ¿Qué planeamos hacer en los próximos días?. Se planea hacer Deploy de la aplicacion en Heroku
+* ¿Tenemos algún inconveniente que nos impida realizar llevar a cabo las tareas? No por el momento.
 
 ## Revisión
-
+Pudimos completar las Issues que teniamos planeadas y se planea continuar con las mejoras esteticas
 
 ## Retrospectiva
+Mejoramos mucho las visualizaciones en el sistema asi como tambien pudimos avanzar en el proyecto para poder completar tareas que nos tenian demorados.
 
 ## A mejorar
+Los tiempos de respuesta frente a los nuevos inconvenientes que surgieron con las herramientas nuevas.
