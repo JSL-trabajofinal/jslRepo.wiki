@@ -25,13 +25,9 @@ Jueves 10:
 * ¿Qué planeamos hacer en los próximos días? Hosting del sistema y generar la apk para Android.
 * ¿Tenemos algún inconveniente que nos impida realizar llevar a cabo las tareas? No por el momento.
 
+## Revisión
+Completamos todas la issues planteadas en la planificación.
 
 ## Retrospectiva
+Logramos terminar la issues restantes, para finalizar el proyecto, en medio sprint, terminamos de consolidar una buena comunicación y mejorar los tiempos lo que nos permitió terminar antes de la fecha estimada. 
 
--
-
-### A mejorar
--
-
-### Problemas
--
