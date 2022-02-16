@@ -15,19 +15,19 @@ Scrums diarios: martes y jueves 18 hs (30 min.)
 
 Martes 08:
 
-* ¿Qué hicimos hasta el momento? 
-* ¿Qué planeamos hacer en los próximos días?
-* ¿Tenemos algún inconveniente que nos impida realizar llevar a cabo las tareas? 
+* ¿Qué hicimos hasta el momento? Estamos realizando mejoras visuales en los menus.
+* ¿Qué planeamos hacer en los próximos días? Terminar las mejoras visuales tanto en la aplicación web como en la apk.
+* ¿Tenemos algún inconveniente que nos impida realizar llevar a cabo las tareas?  No por el momento.
 
 Jueves 10:
 
-* ¿Qué hicimos hasta el momento? 
-* ¿Qué planeamos hacer en los próximos días?
-* ¿Tenemos algún inconveniente que nos impida realizar llevar a cabo las tareas? 
+* ¿Qué hicimos hasta el momento? Terminamos las mejoras visuales, en el sistema web y la apk.
+* ¿Qué planeamos hacer en los próximos días? Hosting del sistema y generar la apk para Android.
+* ¿Tenemos algún inconveniente que nos impida realizar llevar a cabo las tareas? No por el momento.
 
 
 ## Retrospectiva
-### Bien
+
 -
 
 ### A mejorar
